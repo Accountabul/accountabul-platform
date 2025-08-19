@@ -1,0 +1,36 @@
+[
+    {
+        "model": "leadgen__tenant.tenant",
+        "pk": "3fa85f64-5717-4562-b3fc-2c963f66afa6",
+        "fields": {
+            "name": "Test",
+            "domain": "https://www.linkedin.com",
+            "communication_emails": ["engrshul@gmail.com", "anshuldevx@gmail.com"],
+            "communication_phones": ["9873601709", "+918882607843"],
+            "is_deleted": false,
+            "created_at": "2025-01-01T10:00:00Z",
+            "updated_at": "2025-01-01T12:00:00Z",
+            "facebook_link": "https://facebook.com/test",
+            "instagram_link": "https://instagram.com/test",
+            "twitter_link": "https://twitter.com/test",
+            "status": "active"
+        }
+    },
+    {
+        "model": "leadgen__tenant.tenant",
+        "pk": "3fa85f64-5000-4562-b3fc-2c843f66afa1",
+        "fields": {
+            "name": "Sharanya Care",
+            "domain": "https://www.sharanyacare.com",
+            "communication_emails": ["drnikhilkumar89@gmail.com", "subhashhealthcare@gmail.com"],
+            "communication_phones": ["8588862527"],
+            "is_deleted": false,
+            "created_at": "2025-01-01T10:00:00Z",
+            "updated_at": "2025-01-01T12:00:00Z",
+            "facebook_link": "https://facebook.com/sharanyacare",
+            "instagram_link": "https://instagram.com/sharanyacare",
+            "twitter_link": "https://twitter.com/sharanyacare",
+            "status": "active"
+        }
+    }
+]
